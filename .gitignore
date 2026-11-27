@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.mp3
+*.mp4
+*.webm
+.env
+.env.*
+tsconfig.tsbuildinfo
+.DS_Store
